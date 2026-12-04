@@ -1,0 +1,9 @@
+{
+  "name": "vm-store",
+  "version": "1.0.0",
+  "description": "VM Store - e-commerce de tênis e roupas (API REST + SQLite + front-end)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=22.5" },
+  "license": "MIT"
+}
